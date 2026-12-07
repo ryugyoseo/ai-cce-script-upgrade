@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["items", "unassigned"],
+  "properties": {
+    "unassigned": {
+      "description": "Questions about user requests that cannot be mapped to a selected item.",
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "action", "evidence", "before", "after", "reason", "confirm", "function"],
+        "properties": {
+          "code": { "type": "string", "description": "Selected UCDOK item code." },
+          "action": { "type": "string", "enum": ["CHANGE", "NO_CHANGE", "DEFERRED"] },
+          "evidence": { "type": "string", "description": "Observed evidence, including reference version when relevant." },
+          "before": { "type": "string", "description": "Current behavior and known RESULT/STATUS." },
+          "after": { "type": "string", "description": "Proposed behavior and expected RESULT/STATUS." },
+          "reason": { "type": "string", "description": "Decision rationale and the interpreted requested change." },
+          "confirm": { "type": "string", "description": "What the user must clarify, or an empty string. Leave that part unapplied." },
+          "function": { "type": "string", "description": "Complete revised Bash function for CHANGE only, otherwise empty." }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+scope	path	lookup
+*	references/01. 사전 지시사항.md	기준과 XML의 공통 출력 형식 확인
+*	03. read_ko_v3.txt	상세진단기준의 참조 기준에 매핑된 가이드 절만 확인
+*	references/03. 2026년 전자금융기반시설 보안 취약점 평가 신구대조표_docker.csv	기준 TSV의 해당 PRCC 판정 근거가 불명확한 경우 해당 행 확인

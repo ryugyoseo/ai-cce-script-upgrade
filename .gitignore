@@ -1,0 +1,14 @@
+/output/
+/.env*
+/.codex/
+/.aws/
+/backup/
+/old_reports/
+/docs/daily_work_summary/
+/Finance_Docker_*.xml
+!/Finance_Docker_hostname_ip_date.xml
+/manifests/.docker-result-examples.json.*
+__pycache__/
+*.log
+*.key
+*.pem

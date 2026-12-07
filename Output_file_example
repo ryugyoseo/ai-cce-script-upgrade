@@ -1,0 +1,11 @@
+<![CDATA[
+[판정 기준]
+기준표의 세부 판정 기준은 마스킹했습니다.
+
+[수집]
+dockerd 실행 인자와 설정 파일의 log-level
+
+[현황]
+유효 log-level=info
+]]>
+<RESULT_COMMENT>[양호] 시스템 주요 이벤트 로그 설정이 적절하게 설정되어 있으므로 양호함</RESULT_COMMENT>
